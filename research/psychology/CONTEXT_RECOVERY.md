@@ -72,13 +72,13 @@ If control files disagree:
 - INT-05: **COMPLETE_FOR_CURRENT_SCOPE v1.0 — 24/24 PASS — GO FOR STAGE 2 WITH SCOPE CONTROLS**.
 - Stage 1 qualification: **COMPLETE_FOR_CURRENT_SCOPE**.
 - Cross-domain blocking contradictions identified by INT-01: **0**.
-- Next ordinary work state: IQ-06.3 — empirical high-range differentiation (see active route).
+- Next ordinary work state: IQ-06.4 — independent expert case practice (see active route).
 - No next generic qualification block is scheduled.
 - Integration directory: `research/psychology/qualification/26_integration/`.
 
 ## 4. Latest canonical block
 
-Active IQ block: `specialized_qualification/intelligence_assessment/README.md` (IQ-06.2 quantitative interpretation; next IQ-06.3).
+Active IQ block: `specialized_qualification/intelligence_assessment/README.md` (IQ-06.3 empirical high-range differentiation; next IQ-06.4).
 
 `research/psychology/qualification/26_integration/INT-05_final_sufficiency_audit_stage2_readiness_requalification_contract.md`
 
@@ -150,7 +150,7 @@ Stop immediately if:
 
 After recovery, the next qualification step is:
 
-**IQ-06.3 — empirical high-range differentiation. Qualification IN_PROGRESS; independent case practice pending IQ-06.4.**
+**IQ-06.4 — independent expert case practice. Qualification IN_PROGRESS; individual high-range validation pending.**
 
 INT-01 found no blocking canonical contradiction. INT-02 established integrated person-level transfer. INT-03 established the stage-based analytic error taxonomy. INT-04 established operational checklist compression. INT-05 closed qualification for current scope.
 
