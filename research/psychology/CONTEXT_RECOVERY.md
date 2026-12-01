@@ -72,13 +72,13 @@ If control files disagree:
 - INT-05: **COMPLETE_FOR_CURRENT_SCOPE v1.0 — 24/24 PASS — GO FOR STAGE 2 WITH SCOPE CONTROLS**.
 - Stage 1 qualification: **COMPLETE_FOR_CURRENT_SCOPE**.
 - Cross-domain blocking contradictions identified by INT-01: **0**.
-- Next ordinary work state: IQ — bounded private application; practical qualification partial (see active route).
+- Next ordinary work state: IQ-06.1 — practical expert intelligence assessment (see active route).
 - No next generic qualification block is scheduled.
 - Integration directory: `research/psychology/qualification/26_integration/`.
 
 ## 4. Latest canonical block
 
-Active IQ block: `specialized_qualification/intelligence_assessment/README.md` (IQ-05R.6 criterion-data access and bounded application).
+Active IQ block: `specialized_qualification/intelligence_assessment/README.md` (IQ-06 completion plan; next IQ-06.1).
 
 `research/psychology/qualification/26_integration/INT-05_final_sufficiency_audit_stage2_readiness_requalification_contract.md`
 
@@ -150,7 +150,7 @@ Stop immediately if:
 
 After recovery, the next qualification step is:
 
-**IQ — bounded private application. Practical qualification partial; direct expert calibration remains unverified. See active route.**
+**IQ-06.1 — practical expert intelligence assessment. Qualification IN_PROGRESS; see IQ-06 plan.**
 
 INT-01 found no blocking canonical contradiction. INT-02 established integrated person-level transfer. INT-03 established the stage-based analytic error taxonomy. INT-04 established operational checklist compression. INT-05 closed qualification for current scope.
 
