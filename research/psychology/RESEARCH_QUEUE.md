@@ -1340,7 +1340,7 @@ Established:
 
 ## Current next action
 
-**Current active IQ route.** IQ-06.4c PARTIAL — audit FPT task scoring/variant definitions and session linkage; then seek independent adult normed criterion and free-response reasoning protocols. AGL raw CPM pilot and FPT matrix-accuracy held-out prediction complete for their respective samples; normative FSIQ, free-response and extreme-tail validation OPEN. IQ IN_PROGRESS; GFT-20 REVIEW_REQUIRED.
+**Current active IQ route.** IQ-06.4c PARTIAL — verify OpenNeuro ds005498 WASI/FAS methods and independent score derivation before held-out prediction; seek adult normed IQ with articulated reasoning separately. AGL and FPT task-score predictions and FPT scoring/session audit complete for their scope; normative FSIQ, free-response and extreme-tail validation OPEN. IQ IN_PROGRESS; GFT-20 REVIEW_REQUIRED.
 
 No individualized observations, model propositions, completed checklists, or model-update cards may be written to GitHub.
 
