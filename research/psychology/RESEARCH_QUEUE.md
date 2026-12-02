@@ -1340,7 +1340,7 @@ Established:
 
 ## Current next action
 
-**GFT-13.1 — active targeted requalification.** GFT-05.1–05.4 complete for specified scope; GFT-05 COMPLETE_FOR_SPECIFIED_SCOPE; GFT-06.1–06.4 complete for specified scope; GFT-06 COMPLETE_FOR_SPECIFIED_SCOPE; GFT-07.1–07.4 complete for specified scope; GFT-07 COMPLETE_FOR_SPECIFIED_SCOPE; Phase II complete for specified scope; GFT-08.1–08.5 complete for specified scope; GFT-08 COMPLETE_FOR_SPECIFIED_SCOPE; Q-02-tail, Q-03-tail, Q-04-tail, Q-05-tail, Q-06-tail, Q-07-tail and Q-08-tail remain OPEN. See local GFT RESEARCH_QUEUE and CONTEXT_RECOVERY. Stage 2 private baseline reconciliation is a separate historical route, not the active continuation.
+**Current active IQ route.** IQ-06.4c PARTIAL — audit FPT task scoring/variant definitions and session linkage; then seek independent adult normed criterion and free-response reasoning protocols. AGL raw CPM pilot and FPT matrix-accuracy held-out prediction complete for their respective samples; normative FSIQ, free-response and extreme-tail validation OPEN. IQ IN_PROGRESS; GFT-20 REVIEW_REQUIRED.
 
 No individualized observations, model propositions, completed checklists, or model-update cards may be written to GitHub.
 
