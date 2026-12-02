@@ -72,13 +72,13 @@ If control files disagree:
 - INT-05: **COMPLETE_FOR_CURRENT_SCOPE v1.0 — 24/24 PASS — GO FOR STAGE 2 WITH SCOPE CONTROLS**.
 - Stage 1 qualification: **COMPLETE_FOR_CURRENT_SCOPE**.
 - Cross-domain blocking contradictions identified by INT-01: **0**.
-- Next ordinary work state: IQ-06.4c — adult reasoning protocols and criterion-linked expert practice (see active route).
+- Next ordinary work state: IQ-06.4c continuation — obtain independent adult IQ/Raven paired with reasoning responses; retest component checked (see active route).
 - No next generic qualification block is scheduled.
 - Integration directory: `research/psychology/qualification/26_integration/`.
 
 ## 4. Latest canonical block
 
-Active IQ block: `specialized_qualification/intelligence_assessment/README.md` (IQ-06.4b reasoning/achievement case practice; next IQ-06.4c).
+Active IQ block: `specialized_qualification/intelligence_assessment/README.md` (IQ-06.4c PARTIAL: real response retest validation done; independent adult IQ criterion pending).
 
 `research/psychology/qualification/26_integration/INT-05_final_sufficiency_audit_stage2_readiness_requalification_contract.md`
 
@@ -150,7 +150,7 @@ Stop immediately if:
 
 After recovery, the next qualification step is:
 
-**IQ-06.4c — adult reasoning protocols and criterion-linked expert practice. Qualification IN_PROGRESS; school-age case practice performed, adult free reasoning and extreme-range validation pending.**
+**IQ-06.4c continuation — obtain adult reasoning protocols matched to independent IQ or Raven criterion; predict before revealing criterion. Qualification IN_PROGRESS; adult syllogism retest validation done, independent adult IQ, free reasoning and extreme-range validation pending.**
 
 INT-01 found no blocking canonical contradiction. INT-02 established integrated person-level transfer. INT-03 established the stage-based analytic error taxonomy. INT-04 established operational checklist compression. INT-05 closed qualification for current scope.
 
