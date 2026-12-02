@@ -72,13 +72,13 @@ If control files disagree:
 - INT-05: **COMPLETE_FOR_CURRENT_SCOPE v1.0 — 24/24 PASS — GO FOR STAGE 2 WITH SCOPE CONTROLS**.
 - Stage 1 qualification: **COMPLETE_FOR_CURRENT_SCOPE**.
 - Cross-domain blocking contradictions identified by INT-01: **0**.
-- Next ordinary work state: IQ-06.4c PARTIAL — audit FPT task scoring/variant definitions and session linkage; then seek independent adult normed criterion and free-response reasoning protocols. AGL raw CPM pilot and FPT matrix-accuracy held-out prediction complete for their respective samples; normative FSIQ, free-response and extreme-tail validation OPEN. IQ IN_PROGRESS; GFT-20 REVIEW_REQUIRED.
+- Next ordinary work state: IQ-06.4c PARTIAL — verify OpenNeuro ds005498 WASI/FAS methods and independent score derivation before held-out prediction; seek adult normed IQ with articulated reasoning separately. AGL and FPT task-score predictions and FPT scoring/session audit complete for their scope; normative FSIQ, free-response and extreme-tail validation OPEN. IQ IN_PROGRESS; GFT-20 REVIEW_REQUIRED.
 - No next generic qualification block is scheduled.
 - Integration directory: `research/psychology/qualification/26_integration/`.
 
 ## 4. Latest canonical block
 
-Active IQ block: `specialized_qualification/intelligence_assessment/README.md` (IQ-06.4c PARTIAL — audit FPT task scoring/variant definitions and session linkage; then seek independent adult normed criterion and free-response reasoning protocols. AGL raw CPM pilot and FPT matrix-accuracy held-out prediction complete for their respective samples; normative FSIQ, free-response and extreme-tail validation OPEN. IQ IN_PROGRESS; GFT-20 REVIEW_REQUIRED.).
+Active IQ block: `specialized_qualification/intelligence_assessment/README.md` (IQ-06.4c PARTIAL — verify OpenNeuro ds005498 WASI/FAS methods and independent score derivation before held-out prediction; seek adult normed IQ with articulated reasoning separately. AGL and FPT task-score predictions and FPT scoring/session audit complete for their scope; normative FSIQ, free-response and extreme-tail validation OPEN. IQ IN_PROGRESS; GFT-20 REVIEW_REQUIRED.).
 
 `research/psychology/qualification/26_integration/INT-05_final_sufficiency_audit_stage2_readiness_requalification_contract.md`
 
@@ -150,7 +150,7 @@ Stop immediately if:
 
 After recovery, the next qualification step is:
 
-**IQ-06.4c PARTIAL — audit FPT task scoring/variant definitions and session linkage; then seek independent adult normed criterion and free-response reasoning protocols. AGL raw CPM pilot and FPT matrix-accuracy held-out prediction complete for their respective samples; normative FSIQ, free-response and extreme-tail validation OPEN. IQ IN_PROGRESS; GFT-20 REVIEW_REQUIRED.**
+**IQ-06.4c PARTIAL — verify OpenNeuro ds005498 WASI/FAS methods and independent score derivation before held-out prediction; seek adult normed IQ with articulated reasoning separately. AGL and FPT task-score predictions and FPT scoring/session audit complete for their scope; normative FSIQ, free-response and extreme-tail validation OPEN. IQ IN_PROGRESS; GFT-20 REVIEW_REQUIRED.**
 
 INT-01 found no blocking canonical contradiction. INT-02 established integrated person-level transfer. INT-03 established the stage-based analytic error taxonomy. INT-04 established operational checklist compression. INT-05 closed qualification for current scope.
 
