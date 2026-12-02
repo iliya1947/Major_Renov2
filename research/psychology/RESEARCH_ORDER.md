@@ -63,7 +63,7 @@ There is no next general qualification block. Active targeted specialty route is
 
 GFT historical route: GFT-01–19 COMPLETE_FOR_SPECIFIED_SCOPE; GFT-20 REVIEW_REQUIRED per final report 2026-11-27; all local limitations remain. General qualification COMPLETE_FOR_CURRENT_SCOPE. Other specialties retain separate statuses; private application remains separate.
 
-Current next action: IQ-06.4c PARTIAL — audit FPT task scoring/variant definitions and session linkage; then seek independent adult normed criterion and free-response reasoning protocols. AGL raw CPM pilot and FPT matrix-accuracy held-out prediction complete for their respective samples; normative FSIQ, free-response and extreme-tail validation OPEN. IQ IN_PROGRESS; GFT-20 REVIEW_REQUIRED.
+Current next action: IQ-06.4c PARTIAL — verify OpenNeuro ds005498 WASI/FAS methods and independent score derivation before held-out prediction; seek adult normed IQ with articulated reasoning separately. AGL and FPT task-score predictions and FPT scoring/session audit complete for their scope; normative FSIQ, free-response and extreme-tail validation OPEN. IQ IN_PROGRESS; GFT-20 REVIEW_REQUIRED.
 
 Reopen qualification only when a concrete trigger exists:
 
